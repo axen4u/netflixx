@@ -1,4 +1,5 @@
-import type { Icon, MEDIA_TYPE, Profile, User } from "@prisma/client"
+import type { Icon, Profile, User } from "@prisma/client"
+import type { MEDIA_TYPE } from "@/lib/constants"
 
 export type SetState<T> = React.Dispatch<React.SetStateAction<T>>
 

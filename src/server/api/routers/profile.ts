@@ -1,5 +1,5 @@
 import { createTRPCRouter, protectedProcedure } from "@/server/api/trpc"
-import { LANGUAGE } from "@prisma/client"
+import { LANGUAGE } from "@/lib/constants"
 import { TRPCError } from "@trpc/server"
 import { z } from "zod"
 

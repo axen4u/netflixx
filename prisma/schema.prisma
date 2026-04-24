@@ -3,7 +3,7 @@ generator client {
 }
 
 datasource db {
-    provider     = "mysql"
+    provider     = "sqlite"
     url          = env("DATABASE_URL")
     relationMode = "prisma"
 }
@@ -15,12 +15,12 @@ model Account {
     type              String
     provider          String
     providerAccountId String
-    refresh_token     String? @db.Text
-    access_token      String? @db.Text
+    refresh_token     String?
+    access_token      String?
     expires_at        Int?
     token_type        String?
     scope             String?
-    id_token          String? @db.Text
+    id_token          String?
     session_state     String?
     user              User    @relation(fields: [userId], references: [id], onDelete: Cascade)
 
@@ -73,7 +73,7 @@ model Profile {
     email      String?
     pin        Int?
     icon       Icon     @relation(fields: [iconId], references: [id], onDelete: Cascade)
-    language   LANGUAGE @default(ENGLISH)
+    language   String @default("ENGLISH")
     gameHandle String?
     user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
     createdAt  DateTime @default(now())
@@ -102,9 +102,9 @@ model MyShow {
     original_title     String?
     poster_path        String?
     backdrop_path      String?
-    overview           String?    @db.Text
+    overview           String?
     original_language  String
-    media_type         MEDIA_TYPE
+    media_type         String
     status             String?
     tagline            String?
     budget             Int?
@@ -128,33 +128,3 @@ model MyShow {
     @@index([profileId])
 }
 
-enum MEDIA_TYPE {
-    movie
-    tv
-}
-
-enum LANGUAGE {
-    BAHASA_INDONESIA
-    BAHASA_MELAYU
-    DANSK
-    DEUTSCH
-    ENGLISH
-    ESPANOL
-    FILIPINO
-    FRANCAIS
-    HRVATSKI
-    ITALIANO
-    HINDI
-    BANGLA
-    MAGYAR
-    NEDERLANDS
-    NORSK_BOKMAL
-    POLSKI
-    PORTUGUES
-    ROMANA
-    SUOMI
-    SVENSKA
-    TIENG_VIET
-    TURKCE
-    CESTINA
-}

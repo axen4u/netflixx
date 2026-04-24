@@ -17,3 +17,34 @@ export const itemFade: Variants = {
     opacity: 1,
   },
 }
+
+export enum MEDIA_TYPE {
+    movie = "movie",
+    tv = "tv",
+}
+
+export enum LANGUAGE {
+    BAHASA_INDONESIA = "BAHASA_INDONESIA",
+    BAHASA_MELAYU = "BAHASA_MELAYU",
+    DANSK = "DANSK",
+    DEUTSCH = "DEUTSCH",
+    ENGLISH = "ENGLISH",
+    ESPANOL = "ESPANOL",
+    FILIPINO = "FILIPINO",
+    FRANCAIS = "FRANCAIS",
+    HRVATSKI = "HRVATSKI",
+    ITALIANO = "ITALIANO",
+    HINDI = "HINDI",
+    BANGLA = "BANGLA",
+    MAGYAR = "MAGYAR",
+    NEDERLANDS = "NEDERLANDS",
+    NORSK_BOKMAL = "NORSK_BOKMAL",
+    POLSKI = "POLSKI",
+    PORTUGUES = "PORTUGUES",
+    ROMANA = "ROMANA",
+    SUOMI = "SUOMI",
+    SVENSKA = "SVENSKA",
+    TIENG_VIET = "TIENG_VIET",
+    TURKCE = "TURKCE",
+    CESTINA = "CESTINA",
+}

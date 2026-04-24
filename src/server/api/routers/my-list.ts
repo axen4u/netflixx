@@ -1,5 +1,5 @@
 import { createTRPCRouter, protectedProcedure } from "@/server/api/trpc"
-import { MEDIA_TYPE } from "@prisma/client"
+import { MEDIA_TYPE } from "@/lib/constants"
 import { TRPCError } from "@trpc/server"
 import { z } from "zod"
 
